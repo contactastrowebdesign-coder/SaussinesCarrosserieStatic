@@ -121,11 +121,13 @@ function handleHeaderScroll(header, lastScroll) {
     const currentScroll = window.pageYOffset;
     
     if (currentScroll > 100) {
-        header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.15)';
-        header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+        header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.5)';
+        header.style.backgroundColor = 'rgba(10, 10, 10, 0.98)';
+        header.style.borderBottom = '1px solid rgba(196, 30, 58, 0.3)';
     } else {
-        header.style.boxShadow = '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)';
-        header.style.backgroundColor = '#ffffff';
+        header.style.boxShadow = 'none';
+        header.style.backgroundColor = 'rgba(10, 10, 10, 0.9)';
+        header.style.borderBottom = '1px solid #222222';
     }
 }
 
@@ -195,13 +197,13 @@ function showFormMessage(message, type) {
     ';
     
     if (type === 'success') {
-        messageElement.style.backgroundColor = '#d4edda';
-        messageElement.style.color = '#155724';
-        messageElement.style.border = '1px solid #c3e6cb';
+        messageElement.style.backgroundColor = 'rgba(34, 197, 94, 0.15)';
+        messageElement.style.color = '#22c55e';
+        messageElement.style.border = '1px solid rgba(34, 197, 94, 0.3)';
     } else {
-        messageElement.style.backgroundColor = '#f8d7da';
-        messageElement.style.color = '#721c24';
-        messageElement.style.border = '1px solid #f5c6cb';
+        messageElement.style.backgroundColor = 'rgba(196, 30, 58, 0.15)';
+        messageElement.style.color = '#e63950';
+        messageElement.style.border = '1px solid rgba(196, 30, 58, 0.3)';
     }
     
     const form = document.querySelector('.contact-form');
